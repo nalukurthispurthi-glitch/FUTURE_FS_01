@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global styles */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #020617 0%,
+    #0f172a 35%,
+    #111827 70%,
+    #1e1b4b 100%
+  );
+
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Animated star background */
+.stars {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px);
+
+  background-size: 50px 50px;
+  opacity: 0.12;
+  animation: twinkle 8s linear infinite;
+}
+
+/* Floating glow animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float-animation {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Star twinkle effect */
+@keyframes twinkle {
+  0% {
+    opacity: 0.08;
+  }
+
+  50% {
+    opacity: 0.18;
+  }
+
+  100% {
+    opacity: 0.08;
+  }
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(
+    to right,
+    #22d3ee,
+    #a855f7,
+    #ec4899
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
